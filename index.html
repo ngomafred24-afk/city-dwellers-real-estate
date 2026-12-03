@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CITY DWELLERS REAL ESTATES LIMITED | Your Key to Urban Living</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            green: '#1B5E20',
+                            greenLight: '#2E7D32',
+                            greenSoft: '#E8F5E9',
+                            gold: '#C59B27',
+                            goldLight: '#D4AF37',
+                            goldSoft: '#FDF8E7',
+                            slate: '#1E293B',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-green selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-brand-slate text-white text-xs sm:text-sm py-2.5 px-4 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 text-center sm:text-left">
+                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-brand-gold text-slate-900">
+                    <i class="fa-solid fa-door-open mr-1"></i> WE'RE OPEN
+                </span>
+                <span class="text-slate-200 truncate">Plot# F737, Emmasdale, Next To Hungry Lion, Great North Rd</span>
+            </div>
+            <div class="flex items-center gap-4 font-medium">
+                <a href="tel:+260767237940" class="hover:text-brand-goldLight transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-brand-goldLight"></i> +260 767 237 940
+                </a>
+                <span class="text-slate-600 hidden md:inline">|</span>
+                <a href="tel:+260572393344" class="hover:text-brand-goldLight transition hidden md:flex items-center gap-1.5">
+                    +260 572 393 344
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo (Custom SVG matching house-in-circle gold/green emblem) -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer Gold Circle -->
+                            <circle cx="50" cy="50" r="45" stroke="#C59B27" stroke-width="5" fill="#FFFFFF"/>
+                            <!-- Roof & House Outline in Gold -->
+                            <path d="M24 48L50 25L76 48" stroke="#C59B27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M32 43V72" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M68 43V66" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                            <!-- Chimney -->
+                            <path d="M63 29V37" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                            <!-- Green Four-Pane Window -->
+                            <rect x="43" y="43" width="6" height="6" rx="1" fill="#2E7D32"/>
+                            <rect x="51" y="43" width="6" height="6" rx="1" fill="#2E7D32"/>
+                            <rect x="43" y="51" width="6" height="6" rx="1" fill="#2E7D32"/>
+                            <rect x="51" y="51" width="6" height="6" rx="1" fill="#2E7D32"/>
+                            <!-- Rolling Hill / Horizon Curves in Gold -->
+                            <path d="M16 72C32 62 56 62 84 74" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M26 82C44 73 62 74 78 81" stroke="#C59B27" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-display font-extrabold text-lg sm:text-xl tracking-tight text-brand-green leading-none">
+                            CITY DWELLERS
+                        </span>
+                        <span class="block text-[10px] sm:text-xs font-bold tracking-widest text-slate-700 uppercase mt-1">
+                            Real Estates Limited
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-slate-700">
+                    <a href="#home" class="hover:text-brand-green transition">Home</a>
+                    <a href="#plots" class="hover:text-brand-green transition">Available Plots</a>
+                    <a href="#calculator" class="hover:text-brand-green transition">Payment Plans</a>
+                    <a href="#why-land" class="hover:text-brand-green transition">Why Buy Land</a>
+                    <a href="#contact" class="hover:text-brand-green transition">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="openInquiryModal('General Site Visit Request')" class="bg-brand-green hover:bg-brand-greenLight text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-brand-green/20 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> Book a Site Visit
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl font-medium text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green">Home</a>
+            <a href="#plots" class="mobile-link block px-4 py-2.5 rounded-xl font-medium text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green">Available Plots</a>
+            <a href="#calculator" class="mobile-link block px-4 py-2.5 rounded-xl font-medium text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green">8-Month Payment Calculator</a>
+            <a href="#why-land" class="mobile-link block px-4 py-2.5 rounded-xl font-medium text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green">Why Buy Land</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl font-medium text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green">Contact & Office</a>
+            <div class="pt-2">
+                <button onclick="openInquiryModal('General Site Visit Request')" class="w-full bg-brand-green text-white font-semibold py-3 rounded-xl shadow-md">
+                    Book a Site Visit
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden bg-brand-slate text-white">
+        <!-- Scenic Green Landscape Background with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80" 
+                 onerror="this.src='https://placehold.co/1920x1080/1B5E20/FFFFFF?text=City+Dwellers+Prime+Land'"
+                 alt="Lush green land and open horizon" 
+                 class="w-full h-full object-cover object-center opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900/95 via-slate-900/80 to-brand-green/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Hero Copy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-brand-gold/40 text-brand-goldLight text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-key"></i>
+                        <span>YOUR KEY TO URBAN LIVING</span>
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Open the Door to Your <span class="text-brand-goldLight">Next Chapter</span> in Lusaka.
+                    </h1>
+
+                    <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Invest in the urban future with <strong>CITY DWELLERS REAL ESTATES LIMITED</strong>. We offer verified Titled and Traditional plots in Lusaka’s fastest-growing corridors—<strong>Lusaka West</strong> and <strong>10 Miles (Rock View University)</strong>—with flexible 8-month payment plans.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#plots" class="inline-flex justify-center items-center gap-2 bg-brand-gold hover:bg-brand-goldLight text-slate-950 font-bold px-7 py-4 rounded-xl shadow-lg shadow-brand-gold/25 transition transform hover:-translate-y-0.5 text-base">
+                            <span>Explore Available Plots</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="tel:+260767237940" class="inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white font-semibold px-7 py-4 rounded-xl transition text-base">
+                            <i class="fa-solid fa-phone-volume text-brand-goldLight"></i>
+                            <span>Call +260 767 237 940</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Highlights -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brand-goldLight">K45k</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Starting Plot Price</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">8 Mos</p>
+                            <p class="text-xs sm:text-sm text-slate-300">Flexible Installments</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-extrabold text-brand-goldLight">500m</p>
+                            <p class="text-xs sm:text-sm text-slate-300">From Rock View Univ.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Featured Card ("Come In - We're Open") -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/95 backdrop-blur-md text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-brand-gold/30 relative">
+                        <div class="absolute -top-4 right-6 bg-brand-green text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-md">
+                            Hot Investment Alert
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-goldSoft text-brand-gold flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display font-bold text-lg text-slate-900">Rock View University Plots</h2>
+                                <p class="text-xs font-semibold text-brand-green">10 Miles Campus • 500m – 800m Away</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+                            Ideal for high-demand <strong>student boarding apartments</strong> or family homes. Developed area with a great water table and Title options available.
+                        </p>
+                        <div class="space-y-2.5 bg-slate-50 p-4 rounded-2xl border border-slate-200/80 mb-6 text-sm">
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium text-slate-700">Site 1 (800m from Campus)</span>
+                                <span class="font-bold text-brand-green">From K45,000</span>
+                            </div>
+                            <div class="border-t border-slate-200"></div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium text-slate-700">Site 2 (500m • <span class="text-brand-gold font-bold">On Title</span>)</span>
+                                <span class="font-bold text-brand-green">From K80,000</span>
+                            </div>
+                        </div>
+                        <button onclick="openInquiryModal('Rock View University - 10 Miles Campus Plots')" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                            <span>Reserve a Campus Plot</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Available Plots Catalog Section -->
+    <section id="plots" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-greenSoft text-brand-green text-xs font-bold uppercase tracking-wider mb-3">
+                Prime Locations in Lusaka
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">
+                Available Plots & Pricing
+            </h2>
+            <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                Choose from prime residential and commercial land in Lusaka West and 10 Miles. Transparent cash prices and flexible installment options.
+            </p>
+        </div>
+
+        <!-- Interactive Category Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" id="filter-tabs">
+            <button data-filter="all" class="filter-btn active bg-brand-green text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-sm transition">
+                All Plots (4)
+            </button>
+            <button data-filter="lusaka-west" class="filter-btn bg-white text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green border border-slate-200 font-semibold text-sm px-5 py-2.5 rounded-xl transition">
+                Lusaka West
+            </button>
+            <button data-filter="rock-view" class="filter-btn bg-white text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green border border-slate-200 font-semibold text-sm px-5 py-2.5 rounded-xl transition">
+                10 Miles • Rock View Univ.
+            </button>
+            <button data-filter="titled" class="filter-btn bg-white text-slate-700 hover:bg-brand-greenSoft hover:text-brand-green border border-slate-200 font-semibold text-sm px-5 py-2.5 rounded-xl transition">
+                On Title Land
+            </button>
+        </div>
+
+        <!-- Plots Grid -->
+        <div class="grid md:grid-cols-2 gap-8" id="plots-grid">
+
+            <!-- CARD 1: Lusaka West Prime Land -->
+            <div class="plot-card bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 overflow-hidden flex flex-col" data-category="lusaka-west">
+                <div class="bg-brand-green text-white p-6 relative">
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-2">
+                                <i class="fa-solid fa-location-dot mr-1"></i> LUSAKA WEST
+                            </span>
+                            <h3 class="font-display text-2xl font-bold">Lusaka West Prime Land</h3>
+                            <p class="text-emerald-100 text-sm mt-1">Spacious acreage for residential estates or farming</p>
+                        </div>
+                        <span class="bg-brand-gold text-slate-950 text-xs font-extrabold px-3 py-1.5 rounded-xl whitespace-nowrap">
+                            8-Mo Plan
+                        </span>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <!-- Cash Plan -->
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Cash Plan</span>
+                                <span class="text-xs font-semibold text-brand-green bg-brand-greenSoft px-2.5 py-0.5 rounded-full">Outright Purchase</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/70 space-y-2.5">
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">50m × 50m <span class="text-slate-500 font-normal">(2,500 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K185,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">50m × 100m <span class="text-slate-500 font-normal">(5,000 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K370,000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Installment Plan -->
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Installment Plan</span>
+                                <span class="text-xs font-semibold text-amber-800 bg-brand-goldSoft px-2.5 py-0.5 rounded-full">K50,000 Deposit</span>
+                            </div>
+                            <div class="bg-brand-goldSoft/60 rounded-2xl p-4 border border-brand-gold/30 space-y-2.5">
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">50m × 50m <span class="text-slate-500 font-normal">(2,500 sqm)</span></span>
+                                    <span class="font-extrabold text-slate-900 text-lg">K200,000</span>
+                                </div>
+                                <div class="border-t border-brand-gold/20"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">50m × 100m <span class="text-slate-500 font-normal">(5,000 sqm)</span></span>
+                                    <span class="font-extrabold text-slate-900 text-lg">K400,000</span>
+                                </div>
+                                <ul class="pt-2 text-xs text-slate-700 space-y-1 font-medium">
+                                    <li><i class="fa-solid fa-circle-check text-brand-green mr-1.5"></i> Pay <strong>K50,000 Initial Deposit</strong></li>
+                                    <li><i class="fa-solid fa-circle-check text-brand-green mr-1.5"></i> Clear remaining balance in <strong>8 Months</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                        <button onclick="openInquiryModal('Lusaka West Land (2,500sqm or 5,000sqm)')" class="flex-1 bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 px-5 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calendar-check"></i> Inquire / Book Viewing
+                        </button>
+                        <a href="#calculator" class="sm:w-auto bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-3.5 px-4 rounded-xl transition text-center text-sm flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-calculator text-brand-gold"></i> Calculate
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2: 10 Miles - Rock View University Site 2 (On Title) -->
+            <div class="plot-card bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 border-2 border-brand-gold/60 overflow-hidden flex flex-col" data-category="rock-view titled">
+                <div class="bg-slate-900 text-white p-6 relative">
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <span class="inline-block bg-brand-gold text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full mb-2">
+                                <i class="fa-solid fa-gem mr-1"></i> ON TITLE • SITE 2
+                            </span>
+                            <h3 class="font-display text-2xl font-bold">Rock View Univ. Campus (Site 2)</h3>
+                            <p class="text-slate-300 text-sm mt-1">10 Miles • Only <strong>500m from Campus</strong></p>
+                        </div>
+                        <span class="bg-brand-green text-white text-xs font-bold px-3 py-1.5 rounded-xl whitespace-nowrap">
+                            Closest to Campus
+                        </span>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Titled Plot Sizes & Prices</span>
+                                <span class="text-xs font-bold text-brand-gold bg-brand-goldSoft px-2.5 py-0.5 rounded-full">Title Deeds Ready</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/70 space-y-3">
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">20m × 25m <span class="text-slate-500 font-normal">(500 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K80,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">20m × 30m <span class="text-slate-500 font-normal">(600 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K85,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">30m × 30m <span class="text-slate-500 font-normal">(900 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K100,000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Key Highlights -->
+                        <div class="grid grid-cols-2 gap-2.5 text-xs sm:text-sm font-medium text-slate-700">
+                            <div class="flex items-center gap-2 bg-brand-greenSoft/70 p-2.5 rounded-xl">
+                                <i class="fa-solid fa-building-columns text-brand-green"></i>
+                                <span>Developed Area</span>
+                            </div>
+                            <div class="flex items-center gap-2 bg-brand-greenSoft/70 p-2.5 rounded-xl">
+                                <i class="fa-solid fa-droplet text-blue-600"></i>
+                                <span>Good Water Table</span>
+                            </div>
+                            <div class="flex items-center gap-2 bg-brand-greenSoft/70 p-2.5 rounded-xl">
+                                <i class="fa-solid fa-bed text-brand-green"></i>
+                                <span>Boarding Apartments</span>
+                            </div>
+                            <div class="flex items-center gap-2 bg-brand-greenSoft/70 p-2.5 rounded-xl">
+                                <i class="fa-solid fa-person-walking text-brand-green"></i>
+                                <span>500m to Campus</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="openInquiryModal('Rock View University Site 2 (On Title - 500m from Campus)')" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 px-5 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-calendar-check"></i> Inquire / Book Viewing
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 3: 10 Miles - Rock View University Site 1 -->
+            <div class="plot-card bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 overflow-hidden flex flex-col" data-category="rock-view">
+                <div class="bg-brand-greenLight text-white p-6 relative">
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-2">
+                                <i class="fa-solid fa-school mr-1"></i> 10 MILES • SITE 1
+                            </span>
+                            <h3 class="font-display text-2xl font-bold">Rock View Univ. Campus (Site 1)</h3>
+                            <p class="text-emerald-100 text-sm mt-1">10 Miles • Only <strong>800m from Campus</strong></p>
+                        </div>
+                        <span class="bg-brand-gold text-slate-950 text-xs font-extrabold px-3 py-1.5 rounded-xl whitespace-nowrap">
+                            High ROI
+                        </span>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Plot Sizes & Cash Prices</span>
+                                <span class="text-xs font-semibold text-brand-green bg-brand-greenSoft px-2.5 py-0.5 rounded-full">Affordable Entry</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/70 space-y-3">
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">20m × 20m <span class="text-slate-500 font-normal">(400 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K45,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">20m × 25m <span class="text-slate-500 font-normal">(500 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K50,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">20m × 40m <span class="text-slate-500 font-normal">(800 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K90,000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-600 bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
+                            <i class="fa-solid fa-lightbulb text-brand-gold mr-1.5"></i>
+                            <strong>Investor Note:</strong> Located in a rapidly developing neighborhood with strong water table—perfect for student hostels or starter homes.
+                        </p>
+                    </div>
+
+                    <button onclick="openInquiryModal('Rock View University Site 1 (800m from Campus)')" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 px-5 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-calendar-check"></i> Inquire / Book Viewing
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 4: 10 Miles General Titled & Traditional Land -->
+            <div class="plot-card bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/80 overflow-hidden flex flex-col" data-category="titled">
+                <div class="bg-slate-800 text-white p-6 relative">
+                    <div class="flex justify-between items-start gap-4">
+                        <div>
+                            <span class="inline-block bg-white/15 text-brand-goldLight text-xs font-bold px-3 py-1 rounded-full mb-2">
+                                <i class="fa-solid fa-map-pin mr-1"></i> 10 MILES CORRIDOR
+                            </span>
+                            <h3 class="font-display text-2xl font-bold">10 Miles Titled & Traditional Land</h3>
+                            <p class="text-slate-300 text-sm mt-1">Flexible options for every budget along Great North Rd</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <!-- Titled Land -->
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Titled Land (Cash Price)</span>
+                                <span class="text-xs font-bold text-brand-green bg-brand-greenSoft px-2.5 py-0.5 rounded-full">On Title</span>
+                            </div>
+                            <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/70 space-y-2.5">
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">20m × 30m <span class="text-slate-500 font-normal">(600 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K85,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">30m × 30m <span class="text-slate-500 font-normal">(900 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K100,000</span>
+                                </div>
+                                <div class="border-t border-slate-200"></div>
+                                <div class="flex justify-between items-center text-sm sm:text-base">
+                                    <span class="font-semibold text-slate-800">50m × 40m <span class="text-slate-500 font-normal">(2,000 sqm)</span></span>
+                                    <span class="font-extrabold text-brand-green text-lg">K200,000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Traditional Lands -->
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Traditional Lands (Cash Price)</span>
+                                <span class="text-xs font-semibold text-slate-600 bg-slate-200/70 px-2.5 py-0.5 rounded-full">Budget Friendly</span>
+                            </div>
+                            <div class="bg-brand-goldSoft/50 rounded-2xl p-4 border border-brand-gold/30 flex justify-between items-center text-sm sm:text-base">
+                                <span class="font-semibold text-slate-800">20m × 20m <span class="text-slate-500 font-normal">(400 sqm)</span></span>
+                                <span class="font-extrabold text-slate-900 text-lg">K45,000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="openInquiryModal('10 Miles Titled or Traditional Land')" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 px-5 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-calendar-check"></i> Inquire / Book Viewing
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive Installment Calculator & Payment Plan Section -->
+    <section id="calculator" class="py-16 sm:py-24 bg-brand-slate text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Explanation -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-gold/20 text-brand-goldLight text-xs font-bold uppercase tracking-wider">
+                        Flexible Ownership
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">
+                        Our 8-Month Installment Plan Makes Land Ownership Easy.
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        You don’t need the full cash amount upfront to secure your future in <strong>Lusaka West</strong>. Lock in your plot today with an initial deposit of <strong>K50,000</strong> and clear the remaining balance comfortably over 8 months.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-full bg-brand-green flex items-center justify-center flex-shrink-0 font-bold text-sm">1</div>
+                            <div>
+                                <h4 class="font-bold text-white">Choose Your Plot Size</h4>
+                                <p class="text-sm text-slate-400">Select between 50×50m (2,500sqm) or 50×100m (5,000sqm).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-full bg-brand-green flex items-center justify-center flex-shrink-0 font-bold text-sm">2</div>
+                            <div>
+                                <h4 class="font-bold text-white">Pay K50,000 Initial Deposit</h4>
+                                <p class="text-sm text-slate-400">Immediately secure your plot allocation and documentation.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-full bg-brand-green flex items-center justify-center flex-shrink-0 font-bold text-sm">3</div>
+                            <div>
+                                <h4 class="font-bold text-white">Clear Balance in 8 Months</h4>
+                                <p class="text-sm text-slate-400">Predictable monthly installments with zero hidden surprises.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Calculator Card -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-200">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-6">
+                            <div>
+                                <h3 class="font-display font-bold text-xl text-slate-900">Installment Plan Calculator</h3>
+                                <p class="text-xs text-slate-500">Estimate your monthly payment in Zambian Kwacha (ZMW)</p>
+                            </div>
+                            <span class="w-10 h-10 rounded-xl bg-brand-greenSoft text-brand-green flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-calculator"></i>
+                            </span>
+                        </div>
+
+                        <div class="space-y-6">
+                            <!-- Select Plot Size -->
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">1. Select Lusaka West Plot Size</label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button type="button" id="calc-size-small" onclick="selectCalcPlot(200000, '50x50m (2,500sqm)')" class="calc-plot-btn active text-left p-4 rounded-2xl border-2 border-brand-green bg-brand-greenSoft/50 transition">
+                                        <span class="block text-xs font-bold text-brand-green uppercase">Standard Acreage</span>
+                                        <span class="block font-bold text-slate-900 text-base mt-0.5">50m × 50m (2,500sqm)</span>
+                                        <span class="block text-sm font-extrabold text-slate-700 mt-1">Total: K200,000</span>
+                                    </button>
+                                    <button type="button" id="calc-size-large" onclick="selectCalcPlot(400000, '50x100m (5,000sqm)')" class="calc-plot-btn text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-brand-green/50 transition">
+                                        <span class="block text-xs font-bold text-slate-500 uppercase">Double Acreage</span>
+                                        <span class="block font-bold text-slate-900 text-base mt-0.5">50m × 100m (5,000sqm)</span>
+                                        <span class="block text-sm font-extrabold text-slate-700 mt-1">Total: K400,000</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Initial Deposit Slider -->
+                            <div>
+                                <div class="flex justify-between items-center mb-2">
+                                    <label for="deposit-slider" class="text-sm font-bold text-slate-700">2. Initial Deposit (Min K50,000)</label>
+                                    <span id="deposit-display" class="font-extrabold text-brand-green text-base bg-brand-greenSoft px-3 py-1 rounded-lg">K50,000</span>
+                                </div>
+                                <input type="range" id="deposit-slider" min="50000" max="150000" step="5000" value="50000" class="w-full accent-brand-green h-2 bg-slate-200 rounded-lg cursor-pointer">
+                                <div class="flex justify-between text-xs text-slate-400 mt-1">
+                                    <span>Min: K50,000</span>
+                                    <span id="max-deposit-label">Max: K150,000</span>
+                                </div>
+                            </div>
+
+                            <!-- Duration Slider -->
+                            <div>
+                                <div class="flex justify-between items-center mb-2">
+                                    <label for="months-slider" class="text-sm font-bold text-slate-700">3. Payment Duration (Up to 8 Months)</label>
+                                    <span id="months-display" class="font-extrabold text-slate-900 text-base bg-slate-100 px-3 py-1 rounded-lg">8 Months</span>
+                                </div>
+                                <input type="range" id="months-slider" min="2" max="8" step="1" value="8" class="w-full accent-brand-gold h-2 bg-slate-200 rounded-lg cursor-pointer">
+                                <div class="flex justify-between text-xs text-slate-400 mt-1">
+                                    <span>2 Months</span>
+                                    <span>8 Months</span>
+                                </div>
+                            </div>
+
+                            <!-- Calculated Summary Box -->
+                            <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                                <div>
+                                    <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Estimated Monthly Installment</span>
+                                    <div class="flex items-baseline gap-2 mt-1">
+                                        <span id="monthly-result" class="font-display text-3xl sm:text-4xl font-extrabold text-brand-goldLight">K18,750</span>
+                                        <span class="text-sm text-slate-300">/ month</span>
+                                    </div>
+                                    <p id="balance-summary" class="text-xs text-slate-400 mt-1">Remaining Balance: K150,000 over 8 months</p>
+                                </div>
+                                <button onclick="lockInCalculatedPlan()" class="w-full sm:w-auto bg-brand-gold hover:bg-brand-goldLight text-slate-950 font-bold px-6 py-3.5 rounded-xl transition whitespace-nowrap shadow-md">
+                                    Lock In This Plan
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Buy Land With Us? Section -->
+    <section id="why-land" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-goldSoft text-amber-900 text-xs font-bold uppercase tracking-wider mb-3">
+                Smart Wealth Building
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">
+                Why Invest in Raw Land Today?
+            </h2>
+            <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                Land is the ultimate tangible asset—offering timeless stability, appreciation, and complete freedom to build your vision.
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Benefit 1 -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-2xl bg-brand-greenSoft text-brand-green flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Finite Resource & Appreciation</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    They aren’t making any more land. As Lusaka expands into Lusaka West and 10 Miles, scarcity drives steady capital appreciation and protects your wealth against inflation.
+                </p>
+            </div>
+
+            <!-- Benefit 2 -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-2xl bg-brand-goldSoft text-brand-gold flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Ultimate Flexibility & Control</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Don’t settle for someone else’s blueprints. Gain full control to design your dream home from the ground up and build at your own financial pace without immediate repair costs.
+                </p>
+            </div>
+
+            <!-- Benefit 3 -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-2xl bg-brand-greenSoft text-brand-green flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-building-user"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-slate-900 mb-2">High-Yield Rental Demand</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Our plots 500m–800m from Rock View University (10 Miles Campus) position you to construct student boarding apartments with year-round tenant demand.
+                </p>
+            </div>
+
+            <!-- Benefit 4 -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-2xl bg-brand-goldSoft text-brand-gold flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-file-contract"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Verified Titled & Traditional</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Whether you want On-Title plots for instant bankability or affordable Traditional plots, CITY DWELLERS ensures transparent, secure, and guided acquisition.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Site Visit Booking Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Office Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-green text-white text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-door-open"></i> Come In — We're Open!
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">
+                        Visit Our Office or Schedule a Site Tour.
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Our team is ready to welcome you, answer your documentation questions, and take you on a physical viewing of our Lusaka West and 10 Miles sites.
+                    </p>
+
+                    <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 space-y-5">
+                        <!-- Office Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-brand-greenSoft text-brand-green flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Head Office Location</h4>
+                                <p class="text-sm text-slate-600 mt-0.5">
+                                    Plot# F737, Emmasdale,<br>
+                                    Next To Hungry Lion,<br>
+                                    Along Great North Road, Lusaka
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone Numbers -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-brand-goldSoft text-brand-gold flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Call or WhatsApp Us</h4>
+                                <div class="mt-1 space-y-1 text-sm font-semibold">
+                                    <a href="tel:+260767237940" class="block text-brand-green hover:underline">+260 767 237 940</a>
+                                    <a href="tel:+260572393344" class="block text-slate-700 hover:text-brand-green">+260 572 393 344</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-brand-greenSoft text-brand-green flex items-center justify-center flex-shrink-0 text-lg">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-slate-900 text-sm">Email Inquiries</h4>
+                                <a href="mailto:citydwellersrealltd.office@gmail.com" class="block text-sm text-slate-600 hover:text-brand-green break-all mt-0.5">
+                                    citydwellersrealltd.office@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Direct WhatsApp Button -->
+                        <div class="pt-2">
+                            <a href="https://wa.me/260767237940?text=Hello%20CITY%20DWELLERS%20REAL%20ESTATES%20LIMITED!%20I%20would%20like%20to%20inquire%20about%20available%20plots." 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-3.5 px-5 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Chat on WhatsApp Now</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Site Visit Booking Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-lg border border-slate-200/80">
+                        <h3 class="font-display text-2xl font-bold text-slate-900 mb-2">Book a Free Site Visit</h3>
+                        <p class="text-sm text-slate-500 mb-6">Fill out your details below and a City Dwellers property advisor will confirm your viewing.</p>
+
+                        <form id="booking-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                                    <input type="text" id="client-name" required placeholder="e.g. Chanda Mwansa" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                                    <input type="tel" id="client-phone" required placeholder="e.g. +260 97..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="interest-location" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Interested Location *</label>
+                                    <select id="interest-location" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none text-sm bg-white">
+                                        <option value="Lusaka West (50x50m or 50x100m)">Lusaka West (Cash / 8-Mo Plan)</option>
+                                        <option value="10 Miles - Rock View Univ. Site 2 (On Title)">10 Miles - Rock View Univ. Site 2 (On Title)</option>
+                                        <option value="10 Miles - Rock View Univ. Site 1 (800m)">10 Miles - Rock View Univ. Site 1 (800m)</option>
+                                        <option value="10 Miles - General Titled Land">10 Miles - General Titled Land</option>
+                                        <option value="10 Miles - Traditional Land (20x20m)">10 Miles - Traditional Land (20x20m)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="visit-date" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Viewing Date</label>
+                                    <input type="date" id="visit-date" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Additional Notes or Preferred Plot Size</label>
+                                <textarea id="client-notes" rows="3" placeholder="Tell us if you prefer cash or the 8-month installment plan, or any specific plot size..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none text-sm"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-4 rounded-xl shadow-lg shadow-brand-green/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-base">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Submit Site Visit Request</span>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Banner (Hidden by default) -->
+                        <div id="form-success" class="hidden mt-6 p-5 rounded-2xl bg-brand-greenSoft border border-brand-green/30 text-brand-green">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-xl mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-bold text-base">Site Visit Request Received!</h4>
+                                    <p id="form-success-text" class="text-sm text-slate-700 mt-1"></p>
+                                    <div class="mt-3 flex flex-wrap gap-2">
+                                        <a id="whatsapp-followup-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-brand-green text-white text-xs font-bold px-3.5 py-2 rounded-lg hover:bg-brand-greenLight transition">
+                                            <i class="fa-brands fa-whatsapp"></i> Send Directly via WhatsApp
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-300 pt-14 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+                <!-- Column 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 flex-shrink-0">
+                            <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="45" stroke="#C59B27" stroke-width="5" fill="#FFFFFF"/>
+                                <path d="M24 48L50 25L76 48" stroke="#C59B27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M32 43V72" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                                <path d="M68 43V66" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                                <rect x="43" y="43" width="6" height="6" rx="1" fill="#2E7D32"/>
+                                <rect x="51" y="43" width="6" height="6" rx="1" fill="#2E7D32"/>
+                                <rect x="43" y="51" width="6" height="6" rx="1" fill="#2E7D32"/>
+                                <rect x="51" y="51" width="6" height="6" rx="1" fill="#2E7D32"/>
+                                <path d="M16 72C32 62 56 62 84 74" stroke="#C59B27" stroke-width="4.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block font-display font-extrabold text-lg text-white leading-none">CITY DWELLERS</span>
+                            <span class="block text-[10px] font-bold tracking-widest text-brand-goldLight uppercase mt-1">Real Estates Limited</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        <strong>Your Key to Urban Living.</strong> Connecting families and smart investors with verified titled and traditional land across Lusaka.
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-brand-goldLight transition">Home</a></li>
+                        <li><a href="#plots" class="hover:text-brand-goldLight transition">Lusaka West Plots</a></li>
+                        <li><a href="#plots" class="hover:text-brand-goldLight transition">10 Miles & Rock View Univ. Plots</a></li>
+                        <li><a href="#calculator" class="hover:text-brand-goldLight transition">8-Month Installment Calculator</a></li>
+                        <li><a href="#why-land" class="hover:text-brand-goldLight transition">Why Buy Land</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Contact Us</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-brand-goldLight mt-1"></i>
+                            <span>Plot# F737, Emmasdale, Next To Hungry Lion, Along Great North Road</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-brand-goldLight"></i>
+                            <span>+260 767 237 940 / +260 572 393 344</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-brand-goldLight"></i>
+                            <span class="break-all">citydwellersrealltd.office@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> CITY DWELLERS REAL ESTATES LIMITED. All rights reserved.</p>
+                <p class="text-slate-400">Lusaka, Zambia • Your Key to Urban Living</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Plot Inquiry Modal -->
+    <div id="inquiry-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative animate-fade-in">
+            <button onclick="closeInquiryModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-greenSoft text-brand-green text-xs font-bold uppercase mb-3">
+                <i class="fa-solid fa-house-circle-check"></i> Plot Inquiry
+            </div>
+            <h3 class="font-display text-2xl font-bold text-slate-900 mb-1">Inquire or Book Viewing</h3>
+            <p class="text-sm text-slate-500 mb-5">Selected Property: <strong id="modal-selected-plot" class="text-brand-green"></strong></p>
+
+            <form id="modal-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Name *</label>
+                    <input type="text" id="modal-name" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+                    <input type="tel" id="modal-phone" required placeholder="+260..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Preferred Payment Option</label>
+                    <select id="modal-payment" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-green outline-none text-sm bg-white">
+                        <option value="Cash Plan">Cash Plan</option>
+                        <option value="8-Month Installment Plan (K50,000 Deposit)">8-Month Installment Plan (K50,000 Deposit)</option>
+                        <option value="Need Consultation">Not Sure Yet — Need Consultation</option>
+                    </select>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 px-5 rounded-xl transition shadow-md">
+                        Confirm Inquiry
+                    </button>
+                    <button type="button" onclick="sendModalWhatsApp()" class="bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+                    </button>
+                </div>
+            </form>
+
+            <!-- Modal Confirmation Message -->
+            <div id="modal-confirmation" class="hidden mt-4 p-4 rounded-2xl bg-brand-greenSoft text-brand-green text-sm font-medium">
+                <i class="fa-solid fa-circle-check mr-1.5"></i> Thank you! Your inquiry has been logged. Our Emmasdale office team will contact you shortly.
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactive Functionality -->
+    <script>
+        // Set current copyright year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Plot Category Filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const plotCards = document.querySelectorAll('.plot-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active tab styling
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-brand-green', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                });
+                btn.classList.add('bg-brand-green', 'text-white', 'shadow-sm');
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+
+                const filter = btn.getAttribute('data-filter');
+                plotCards.forEach(card => {
+                    const categories = card.getAttribute('data-category');
+                    if (filter === 'all' || categories.includes(filter)) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Interactive Installment Calculator Logic
+        let selectedPlotTotal = 200000;
+        let selectedPlotLabel = '50x50m (2,500sqm)';
+
+        const depositSlider = document.getElementById('deposit-slider');
+        const monthsSlider = document.getElementById('months-slider');
+        const depositDisplay = document.getElementById('deposit-display');
+        const monthsDisplay = document.getElementById('months-display');
+        const monthlyResult = document.getElementById('monthly-result');
+        const balanceSummary = document.getElementById('balance-summary');
+        const maxDepositLabel = document.getElementById('max-deposit-label');
+
+        function formatZMW(amount) {
+            return 'K' + Math.round(amount).toLocaleString('en-US');
+        }
+
+        function updateCalculator() {
+            const deposit = parseInt(depositSlider.value, 10);
+            const months = parseInt(monthsSlider.value, 10);
+            const remainingBalance = Math.max(0, selectedPlotTotal - deposit);
+            const monthlyInstallment = remainingBalance / months;
+
+            depositDisplay.textContent = formatZMW(deposit);
+            monthsDisplay.textContent = months + (months === 1 ? ' Month' : ' Months');
+            monthlyResult.textContent = formatZMW(monthlyInstallment);
+            balanceSummary.textContent = `Remaining Balance: ${formatZMW(remainingBalance)} over ${months} months`;
+        }
+
+        function selectCalcPlot(totalPrice, label) {
+            selectedPlotTotal = totalPrice;
+            selectedPlotLabel = label;
+
+            const smallBtn = document.getElementById('calc-size-small');
+            const largeBtn = document.getElementById('calc-size-large');
+
+            if (totalPrice === 200000) {
+                smallBtn.classList.add('border-brand-green', 'bg-brand-greenSoft/50');
+                smallBtn.classList.remove('border-slate-200');
+                largeBtn.classList.remove('border-brand-green', 'bg-brand-greenSoft/50');
+                largeBtn.classList.add('border-slate-200');
+                depositSlider.max = 150000;
+                maxDepositLabel.textContent = 'Max: K150,000';
+                if (parseInt(depositSlider.value, 10) > 150000) depositSlider.value = 50000;
+            } else {
+                largeBtn.classList.add('border-brand-green', 'bg-brand-greenSoft/50');
+                largeBtn.classList.remove('border-slate-200');
+                smallBtn.classList.remove('border-brand-green', 'bg-brand-greenSoft/50');
+                smallBtn.classList.add('border-slate-200');
+                depositSlider.max = 300000;
+                maxDepositLabel.textContent = 'Max: K300,000';
+            }
+            updateCalculator();
+        }
+
+        depositSlider.addEventListener('input', updateCalculator);
+        monthsSlider.addEventListener('input', updateCalculator);
+
+        function lockInCalculatedPlan() {
+            const deposit = formatZMW(depositSlider.value);
+            const months = monthsSlider.value;
+            const monthly = monthlyResult.textContent;
+            openInquiryModal(`Lusaka West ${selectedPlotLabel} — Deposit ${deposit}, ${monthly}/mo for ${months} mos`);
+        }
+
+        // Modal Logic
+        const inquiryModal = document.getElementById('inquiry-modal');
+        const modalSelectedPlot = document.getElementById('modal-selected-plot');
+        const modalConfirmation = document.getElementById('modal-confirmation');
+        const modalForm = document.getElementById('modal-form');
+
+        function openInquiryModal(plotTitle) {
+            modalSelectedPlot.textContent = plotTitle;
+            modalConfirmation.classList.add('hidden');
+            modalForm.classList.remove('hidden');
+            inquiryModal.classList.remove('hidden');
+        }
+
+        function closeInquiryModal() {
+            inquiryModal.classList.add('hidden');
+        }
+
+        // Close modal on outside click
+        inquiryModal.addEventListener('click', (e) => {
+            if (e.target === inquiryModal) closeInquiryModal();
+        });
+
+        modalForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            modalForm.classList.add('hidden');
+            modalConfirmation.classList.remove('hidden');
+        });
+
+        function sendModalWhatsApp() {
+            const name = document.getElementById('modal-name').value || 'Prospective Buyer';
+            const payment = document.getElementById('modal-payment').value;
+            const plot = modalSelectedPlot.textContent;
+            const message = encodeURIComponent(
+                `Hello CITY DWELLERS REAL ESTATES LIMITED! My name is ${name}. I am interested in: ${plot} (${payment}). Please assist with viewing details.`
+            );
+            window.open(`https://wa.me/260767237940?text=${message}`, '_blank');
+        }
+
+        // Main Site Visit Booking Form Submission
+        const bookingForm = document.getElementById('booking-form');
+        const formSuccess = document.getElementById('form-success');
+        const formSuccessText = document.getElementById('form-success-text');
+        const whatsappFollowupLink = document.getElementById('whatsapp-followup-link');
+
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('client-name').value;
+            const phone = document.getElementById('client-phone').value;
+            const location = document.getElementById('interest-location').value;
+            const date = document.getElementById('visit-date').value || 'the earliest available date';
+
+            formSuccessText.textContent = `Thank you, ${name}! We have recorded your viewing request for ${location} on ${date}. We will call or WhatsApp you at ${phone} shortly.`;
+            
+            const waText = encodeURIComponent(
+                `Hello CITY DWELLERS! I just booked a site visit on your website.\nName: ${name}\nLocation: ${location}\nPreferred Date: ${date}`
+            );
+            whatsappFollowupLink.href = `https://wa.me/260767237940?text=${waText}`;
+
+            formSuccess.classList.remove('hidden');
+            bookingForm.reset();
+        });
+    </script>
+</body>
+</html>
